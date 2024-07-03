@@ -1,10 +1,10 @@
-***Ein Ethos-lua Tutorial***
+# ***Ein Ethos-lua Tutorial***
 
 <br/><br/><br/>
 
 
 
-**Ziel des Tutorials**
+## **Ziel des Tutorials**
 <br/>
 
 (kleiner Hinweis: wer kein einführended BlaBla lesen möchte bitte direkt weiter zu „Ethos-Lua Basiswissen“
@@ -27,7 +27,7 @@ Links verzweigen allerdings auf Lua Anfängerkurse und Nachschlageseiten
 
 
 
-**Aufbau dieser Dokumentation**
+## **Aufbau dieser Dokumentation**
 <br/>
 
 Der Leitfaden folgt einem „TopDown“ Ansatz.
@@ -51,7 +51,7 @@ Am Ende sollte jeder Teilnehmer in der Lage sein, sich autodidaktisch weiter auf
 
 
 
-**typische lua Anwendungsfälle**
+## **typische lua Anwendungsfälle**
 <br/>
 
 Weshalb sollte man sich überhaupt mit lua für einen Ethos Sender befassen ?
@@ -83,3 +83,5 @@ Beispiele können sein :
 - Ansagen, deren Logik über die der per LSW‘s möglichen hinaus gehen
 
 - individuelles Design der Homepage des Senders etc..
+
+Ansonsten werden lua scrpte auch gerne von Zubehöranbietern genutzt, um deren Hardware zu konfigurieren, oder wie z.B. im Funktionsmodellbau, Funktionalitäten per touch screen zu erweitern.

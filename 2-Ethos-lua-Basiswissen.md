@@ -1,12 +1,12 @@
-## **Ethos lua Basiswissen**
+
 <br/><br/>
 Ich möchte mit den absoluten Grundlagen starten, die überhaupt nichts zum Wissen um die Programmierung beitragen:
 <br/><br/>
-### **Lua Dateien: Namenskonvention und Ordnerstruktur**
+## **Lua Dateien: Namenskonvention und Ordnerstruktur**
 <br/><br/>
 
 
-#### **Wo gehören diese scripte hin, wo finde ich sie, wie gehe ich mit Ihnen als Datei um ?**
+### **Wo gehören diese scripte hin, wo finde ich sie, wie gehe ich mit Ihnen als Datei um ?**
 
 Grundsätzlich müssen sich alle scripte in einem Unterverzeichnis namens „scripts“ befinden.
 
@@ -31,14 +31,14 @@ Wie immer gilt es, sich an Namenskonventionen für Ethos zu halten
 <br/><br/>
 
 
-### **Die unterschiedlichen Lua script Typen in Ethos**
+## **Die unterschiedlichen Lua script Typen in Ethos**
 
 Unter Ethos existieren diverse Lua-Script Typen, die hinsichtlich Funktionsumfang auf Ihr Aufgabengebiet „optimiert“ sind.
 
 Die häufigsten sind:
 <br/><br/>
 
- #### **Widget**
+### **Widget**
 
 Der bekannteste Typ dürfte wohl das widget sein. Diese Luas werden in den Home screen verwendet.
 
@@ -48,16 +48,16 @@ Das bedeutet z.B. dass bei Zeichnen nicht aus diesem Rahmen hinaus gezeichnet we
 <br/><br/>
 
 
-#### **System-tool**
+### **System-tool**
 
 
 
 <br/><br/>
-#### **Sourcescripte**
+### **Sourcescripte**
 
 
 <br/><br/>
-#### **die Registrierung**
+### **die Registrierung**
 
 Was bedeutet "Registrierung" ?
 

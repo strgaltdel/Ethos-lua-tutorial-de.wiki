@@ -2,7 +2,7 @@
 
 
 
-![](Aspose.Words.4a759595-e2d6-49bb-9a21-6c07044aee83.001.png)
+![Ethos-lua-tutorial ](https://github.com/strgaltdel/Ethos-lua-tutorial/blob/main/doc/bmp/00%20main/sample.png)
 
 
 

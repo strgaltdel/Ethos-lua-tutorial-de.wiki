@@ -2,12 +2,13 @@
  
 --- 
 # [Basiswissen](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/2-Ethos-lua-Basiswissen)
-  + ### [Dateien Namenskonvention & Ordner](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/lua-files-und-Ordner)
-  + ### [script Typen](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/script-Typen-in-Ethos)
-  + ### [Registrierung](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/Registrierung)
-  + ### [handler](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/handler)
+  + ### [Dateien Namenskonvention & Ordner](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.1-lua-files-und-Ordner)
+  + ### [script Typen](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.2-script-Typen-in-Ethos)
+  + ### [Registrierung](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.3-Registrierung)
+  + ### [handler](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.4-handler)
 
 --- 
+
 
 
     

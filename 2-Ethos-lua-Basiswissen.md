@@ -99,6 +99,37 @@ end
 <br/><br/>
 
 Eine detailierte Übersicht der script-Typ spezifischen Registrierungs Methoden sowie der parameter sind der Online Doku bzw dem Lua Reference Guide zu entnehmen, Quelle dazu wird später noch gelistet.
-<br/><br/>
+<br/><br/><br/><br/>
+
+## **handler**
+
+### **init**
+
+
+### **create**
+
+
+### **wakeup**
+
+
+### **paint**
+
+
+### **event**
+
+
+### **configure**
+
+
+### **read**
+
+
+### **write**
+
+
+menu
+
+
+close
 
 

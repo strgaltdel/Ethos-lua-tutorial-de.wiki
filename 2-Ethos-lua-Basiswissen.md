@@ -82,25 +82,23 @@ Die Methode so ein script zu registrieren ist eine „Systemfunktion“ und dami
 Ein widget wird beispielsweise mit der Methode „system.registerWidget()“ deklariert.
 Als Code-snippet das mögliche Beispiel eines kompletten init Handlers für ein widget:
 
-`local function init()
+````
 
+local function init()
 system.registerWidget({key="Xample", name=“Beispiel“, create=create, wakeup=wakeup, paint=paint})
+end
 
-end`
+````
 
 
-* - key ist der EINDEUTIGE Schlüssel für das script, dieser darf in keinem anderen script, egal welchen Typs, nochmals vorkommen
-* - name ist der in einer Auswahlliste präsentierte Name
-* - create ist der handler, der beim ersten Aufruf des scripts ausgeführt wird und wird der funktion gleichen namens „create“ zugewiesen
-* - entsprechend wird der Hintergrund handler wakeup definiert
-* - und ebenso der paint handler für grafische Darstellungen
-
+*  key ist der EINDEUTIGE Schlüssel für das script, dieser darf in keinem anderen script, egal welchen Typs, nochmals vorkommen
+*  name ist der in einer Auswahlliste präsentierte Name
+*  create ist der handler, der beim ersten Aufruf des scripts ausgeführt wird und wird der funktion gleichen namens „create“ zugewiesen
+*  entsprechend wird der Hintergrund handler wakeup definiert
+*  und ebenso der paint handler für grafische Darstellungen
+<br/><br/>
 
 Eine detailierte Übersicht der script-Typ spezifischen Registrierungs Methoden sowie der parameter sind der Online Doku bzw dem Lua Reference Guide zu entnehmen, Quelle dazu wird später noch gelistet.
-
-
-
-
 <br/><br/>
 
 

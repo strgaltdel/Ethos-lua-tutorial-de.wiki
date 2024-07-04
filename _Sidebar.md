@@ -1,5 +1,5 @@
-1.[ Home](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.-Intro)
-+ [ Basiswissen](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/2-Ethos-lua-Basiswissen)
+1.[ Intro](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.-Intro)
+  + [ Basiswissen](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/2-Ethos-lua-Basiswissen)
   + [ Dateien Namenskonvention & Ordner](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/lua-files-und-Ordner)
  
 --- 

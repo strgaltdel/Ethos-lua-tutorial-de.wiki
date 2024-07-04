@@ -40,7 +40,7 @@ hier können im Hintergrund z.B. event gesteuert Aufgaben abgearbeitet werden, d
 ### **sonstige scripte**
 
 Ausser den bereits oben genannten scripten existieren weitere Typen mit sehr speziellen Einsatzbereichen, z.B. für RF Module wie Multiprotokoll, Ghost, ELRS, Crossfire
-<br/><br/><br/>``
+<br/><br/><br/>
 ## **die Registrierung**
 
 Was bedeutet "Registrierung" ?

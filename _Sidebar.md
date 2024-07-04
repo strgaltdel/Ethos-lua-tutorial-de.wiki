@@ -1,7 +1,7 @@
 # [Intro](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki)
  
 --- 
-# [Basiswissen](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/2-Ethos-lua-Basiswissen)
+# [Basiswissen](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.0-Ethos-lua-Basiswissen)
   + ### [Dateien Namenskonvention & Ordner](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.1-lua-files-und-Ordner)
   + ### [script Typen](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.2-script-Typen-in-Ethos)
   + ### [Registrierung](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.3-Registrierung)

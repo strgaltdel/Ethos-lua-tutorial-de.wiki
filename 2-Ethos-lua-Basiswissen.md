@@ -127,9 +127,9 @@ Eine detailierte Übersicht der script-Typ spezifischen Registrierungs Methoden 
 ### **write**
 
 
-menu
+### **menu**
 
 
-close
+### **close**
 
 

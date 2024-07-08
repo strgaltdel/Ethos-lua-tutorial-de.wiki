@@ -70,9 +70,6 @@ Wenn also eine Erweiterung / Idee nur einen geringen Anwenderkreis bedient, daf�
 Hier springt lua in die Bresche und ermöglicht es dem Anwender, wenn ihm seine Idee wirklich wichtig ist. weitestgehend die individuellen Bedürfnisse auf seinen Sender selbst umzusetzen.
 <br/><br/>
 
-![Ethos-lua-tutorial ](https://github.com/strgaltdel/Ethos-lua-tutorial/blob/main/doc/bmp/00%20main/sample.png)
-<br/><br/>
-
 Zudem kann er (z.B. via github) sein „Projekt“ der Allgemeinheit zur Verfügung stellen.
 
 Ist das zu Abstrakt?
@@ -84,6 +81,10 @@ Beispiele können sein :
 - Ansagen, deren Logik über die der per LSW‘s möglichen hinaus gehen
 
 - individuelles Design der Homepage des Senders etc..
+
+<br/><br/>
+![Ethos-lua-tutorial ](https://github.com/strgaltdel/Ethos-lua-tutorial/blob/main/doc/bmp/00%20main/sample.png)
+<br/><br/>
 
 Ansonsten werden lua scrpte auch gerne von Zubehöranbietern genutzt, um deren Hardware zu konfigurieren, oder wie z.B. im Funktionsmodellbau, Funktionalitäten per touch screen zu erweitern.
 

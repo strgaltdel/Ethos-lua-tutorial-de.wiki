@@ -83,7 +83,7 @@ Beispiele können sein :
 - individuelles Design der Homepage des Senders etc..
 
 <br/><br/>
-![Ethos-lua-tutorial ](https://github.com/strgaltdel/Ethos-lua-tutorial/blob/main/doc/bmp/00%20main/sample.png)
+![Ethos-lua-tutorial ](https://github.com/strgaltdel/Ethos-lua-tutorial/blob/main/doc/bmp/01%20intro/sample.png)
 <br/><br/>
 
 Ansonsten werden lua scrpte auch gerne von Zubehöranbietern genutzt, um deren Hardware zu konfigurieren, oder wie z.B. im Funktionsmodellbau, Funktionalitäten per touch screen zu erweitern.

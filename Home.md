@@ -4,21 +4,31 @@
 
 <br/><br/><br/>
 
-<br/>
+
 
 
 
 # **Ziel des Tutorials**
+<br/>
 
-*(Kleiner Hinweis: Wer kein einführendes BlaBla lesen möchte, bitte direkt weiter zu „Ethos-Lua Basiswissen“)*
+(kleiner Hinweis: wer kein einführendes BlaBla lesen möchte bitte direkt weiter zu „Ethos-Lua Basiswissen“
 
-Dieses Tutorial vermittelt das Basiswissen der Lua-Programmierung unter Ethos. Nach Abschluss des Tutorials sollte der Anwender in der Lage sein, kleinere Lua-Programme selbstständig zu programmieren.
+Dieses Tutorial vermittelt das Basiswissen der lua Programmierung unter Ethos.
 
-Grundvoraussetzung ist, dass man sich in PC-Technik auskennt und grundlegende Kenntnisse in der Programmierung besitzt. Es ist dabei nicht zwingend erforderlich, bereits in Lua programmiert zu haben. Selbst „Basic“ als Programmiersprache würde bereits das notwendige Hintergrundwissen übermittelt haben.
+Nach Abschluss des Tutorials sollte sich der Anwender in der Lage befinden kleinere lua Programme selbstständig zu programmieren.
 
-Dies ist die erste Version des Tutorials, es soll später sukzessive verfeinert und erweitert werden. Sollte die Bedeutung von Begrifflichkeiten (z.B. handler, interpreter etc.) nicht klar sein, bitte ich daher, falls diese nicht im Glossar aufgeführt sind, mithilfe einer Suchmaschine den Begriff zu klären. Ein Schlagwortverzeichnis wird sukzessive aufgebaut.
+Grundvoraussetzung ist dabei, dass man sich in PC Technik auskennt und grundlegende Kenntnisse in der Programmierung besitzt. Es ist dabei nicht zwingend erforderlich bereits in lua programmiert zu haben.
 
-Es ist nicht Ziel dieses Tutorials, absolute Grundlagen der Programmierung komplett ohne Vorkenntnisse zu vermitteln. Dazu verweisen Links auf Lua-Anfängerkurse und Nachschlageseiten.
+Selbst „Basic“ als Programmiersprache würde bereits das notwendige Hintergrundwissen übermittelt haben.
+
+Dies ist die erste Version des Tutorials, es soll später sukzessive verfeinert und erweitert werden.
+
+Sollte die Bedeutung von Begrifflichkeiten (z.B. handler, interpreter etc.) nicht klar sein, bitte ich daher falls diese nicht Glossar aufgeführt sind,  mithilfe einer Suchmaschine den Begriff zu klären.
+
+Ein Schlagwortverzeichnis wird sukzessive aufgebaut.
+
+Es ist nicht Ziel dieses Tutorials, absolute Grundlagen der Programmierung komplett ohne Vorkenntnisse zu vermitteln.
+Dazu verzweigen Links auf Lua Anfängerkurse und Nachschlageseiten
 
 
 <br/><br/>

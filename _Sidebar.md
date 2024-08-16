@@ -6,8 +6,11 @@
   + ### [script Typen](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.2-script-Typen-in-Ethos)
   + ### [Registrierung](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.3-Registrierung)
   + ### [handler](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.4-handler)
+  + ### [Startprozesse](https://github.com/strgaltdel/Ethos-lua-tutorial-de/wiki/1.5-Startprozesse)
+  + ### [Arbeitsumgebung](https://github.com/strgaltdel/Ethos-lua-tutorial-de/wiki/1.6-die-Arbeitsumgebung)
+  + ### [[Arbeitsumgebung](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.4-handler](https://github.com/strgaltdel/Ethos-lua-tutorial-de/wiki/1.6-die-Arbeitsumgebung))
 
---- 
+
 
 
 

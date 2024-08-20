@@ -1,9 +1,7 @@
  ***Ein Ethos-lua Tutorial***
 
-****ACHTUNG BAUSTELLE !  NUR ALS TEST !!****
 
 <br/><br/><br/>
-
 
 
 

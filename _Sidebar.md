@@ -8,7 +8,7 @@
   + ### [handler](https://github.com/strgaltdel/Ethos-lua-tutorial/wiki/1.4-handler)
   + ### [Startprozesse](https://github.com/strgaltdel/Ethos-lua-tutorial-de/wiki/1.5-Startprozesse)
   + ### [Arbeitsumgebung](https://github.com/strgaltdel/Ethos-lua-tutorial-de/wiki/1.6-die-Arbeitsumgebung)
-  + ### [weitere Informationsquellen](https://github.com/strgaltdel/Ethos-lua-tutorial-de/wiki/1.4-handler%5D(https:/github.com/strgaltdel/Ethos-lua-tutorial-de/wiki/1.6-die-Arbeitsumgebung))
+  + ### [weitere Informationsquellen](https://github.com/strgaltdel/Ethos-lua-tutorial-de/wiki/1.7-weitere-Informationsquellen)
 
 
 
